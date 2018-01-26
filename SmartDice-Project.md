@@ -31,6 +31,8 @@ This figure visualizes the rough architecture, that will be explained in more de
 The dice firmware is written in [Arduino C](https://www.arduino.cc/reference/en/) and handles recognizing movement, communication with the web app and wifi configuration. It also manages the LEDs and the hardware button on the SmartDice.
 Some libraries, including the [PubSubclient](https://pubsubclient.knolleary.net/) by Nick O'Leary, [WifiManager](https://github.com/tzapu/WiFiManager) by tzapu, [i2cdevlib](https://github.com/jrowberg/i2cdevlib) by Jeff Rowberg and some ESP8266 standard libraries are used.
 
+[TODO]
+
 # Web application
 The web applications main goals are **displaying dice roll results** and **enabling interaction with the dice**, like setting the roll mode.
 
@@ -87,3 +89,9 @@ Clients refresh automatically, when a change is made to a session (e.g. a user w
 The security needs of this application are rather low. The dice rolls are executed by the webapplication and can not be manipulated in any meaningful way. The application is intendet to only be used for games. It is expected that no sensitive or personal data will be used. The risk of attacks is very low, since there is not much to gain when the application is used in its intended usecase.
 
 # Conclusion
+[TODO]
+
+There are still some improvements that could be done. 
+The web application could be extended to provide a REST API, so that third party app could use the existing data and infrastructure for extending the dice or game experience.
+Also, more dice roll modes, like randomly ordering users, could be added.
+The dice movements detection could also use some tweaking and might be improved by using the gyroscope of the motion sensor.
