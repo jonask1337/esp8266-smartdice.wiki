@@ -1,14 +1,15 @@
 Content
 1. [Introduction](#introduction)
-2. [Hardware](#hardware)
-3. [Firmware](#firmware)
-4. [Web application](#webapplication)
+1. [Architecture](#architecture)
+1. [Hardware](#hardware)
+1. [Firmware](#firmware)
+1. [Web application](#webapplication)
     - [Models](#models)
     - [Views](#views)
     - [Communication](#communication)
     - [Websockets](#websockets)
     - [Security](#security)
-5. [Conclusion](#conclusion)
+1. [Conclusion](#conclusion)
 
 # Introduction
 ## Project goal
