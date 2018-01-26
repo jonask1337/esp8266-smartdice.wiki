@@ -16,6 +16,7 @@
 ## Project requirements
 
 # Architecture
+![architecture](https://user-images.githubusercontent.com/4355340/35438287-3813466e-0296-11e8-8e17-e20dcda119f8.png)
 # Hardware
 # Firmware
 # Web application
