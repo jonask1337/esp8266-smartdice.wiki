@@ -16,6 +16,12 @@
 # Introduction
 ## Project goal
 ## Project requirements
+The dice must support a communitcation technology in order to send the result of a throw
+to a phone or computer where it will be displayed in the application.
+To detect a throw a acclereometer or gyroscope must be included in the dice.
+A mobile power supply is required to be able to throw the dice properly.
+All these components should be small enough so that they can fit in a case and still 
+can be thrown around without the danger of killing one of your fellow players.
 
 # Architecture
 The overall architecture of this project consists mainly of two parts: the SmartDice device and a web application.
@@ -30,6 +36,14 @@ This figure visualizes the rough architecture, that will be explained in more de
 The foundation for the device is a Wemos D1 Mini with the ESP 8266. A battery shield for managing battery charging and discharging, as well as a motion sensor are added. A cardboard case is used to protect the hardware while in use.
 Three LEDs and small resistors and a tactile button are soldered onto a strip board for device IO.
 ![hardware](https://user-images.githubusercontent.com/4355340/35439932-5f670730-029d-11e8-83fc-3103393de37c.png)
+## Microcontroller
+## Sensor
+## Power supply
+## Case
+For the first protoype of the case a custom carcboard box was created.
+The advantage of using a carboard box is that it can be easily and fast adjusted to your needs.
+It is also pretty lightweight and cheap but still sturdy enough and able to dampen the impact.
+It might not as aesthetically pleasing as a 3D printed case but for prototyping it is well suited.
 
 # Firmware
 The dice firmware is written in [Arduino C](https://www.arduino.cc/reference/en/) and handles recognizing movement, communication with the web app and wifi configuration. It also manages the LEDs and the hardware button on the SmartDice.
