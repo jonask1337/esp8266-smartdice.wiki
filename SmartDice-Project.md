@@ -36,7 +36,7 @@ The django built-in ORM is used for persisting objects. Four models are defined:
 - **GameSession**: *SessionUser* active_user
 - **SessionUser**: *str* name, *GameSession* session
 - **RollResult**: *DateTime* time, *str* mode, *str* value, *SessionUser* user, *GameSession* session
-- **SmartDice**: *int* dice_number, *GameSession* session, *str* mode
+- **SmartDice**: *int* dice_number, *GameSession* session, *str* mode, *int* battery
 
 Everything is connected to the session. That is why the first step in using the application is to either create or join a session. The relevant users, results and devices can then be easily retrieved.
 
