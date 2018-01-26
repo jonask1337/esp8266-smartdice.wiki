@@ -104,12 +104,13 @@ The two mode topics enable the mode to be set either on the device with a physic
 Clients refresh automatically, when a change is made to a session (e.g. a user was added or a dice roll was made). To do so, each client is connected to the backend with a websocket. This websocket is used to send an update event to the clients which reload the page. Like this, the page always stays up to date without the need of constant polling. Note that this could be further improved by only loading changes in the client, instead of the whole page. [Django channels](https://channels.readthedocs.io/en/latest/) is used for the websocket functionality.
 
 ## Security
-The security needs of this application are rather low. The dice rolls are executed by the webapplication and can not be manipulated in any meaningful way. The application is intendet to only be used for games. It is expected that no sensitive or personal data will be used. The risk of attacks is very low, since there is not much to gain when the application is used in its intended usecase.
+The security needs of this application are rather low. The dice rolls are executed by the webapplication and can not be manipulated in any meaningful way. The application is intended to only be used for games. It is expected that no sensitive or personal data will be used. The risk of attacks is very low, since there is not much to gain when the application is used in its intended usecase.
 
 # Conclusion
-[TODO]
+We designed a device, firmware and a web application that can enrich die playing experience of board games and showed with a working prototype, that our technology selection is feasible.
+In the development process, different problems and approaches to building IoT devices were explored.
 
-There are still some improvements that could be done. 
+However, there are still some improvements that could be done. 
 The web application could be extended to provide a REST API, so that third party app could use the existing data and infrastructure for extending the dice or game experience.
 Also, more dice roll modes, like randomly ordering users, could be added.
 The dice movements detection could also use some tweaking and might be improved by using the gyroscope of the motion sensor.
