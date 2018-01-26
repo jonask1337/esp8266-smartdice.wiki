@@ -1,6 +1,5 @@
-Content
+# Content
 1. [Introduction](#introduction)
-
 1. [Architecture](#architecture)
 1. [Hardware](#hardware)
 1. [Firmware](#firmware)
