@@ -26,6 +26,8 @@ This figure visualizes the rough architecture, that will be explained in more de
 ![architecture](https://user-images.githubusercontent.com/4355340/35438287-3813466e-0296-11e8-8e17-e20dcda119f8.png)
 # Hardware
 # Firmware
+The dice firmware is written in [Arduino C](https://www.arduino.cc/reference/en/) and handles recognizing movement, communication with the web app and wifi configuration. It also manages the LEDs and the hardware button on the SmartDice.
+Some libraries, including the PubSubclient by Nick O'Leary, WifiManager by tzapu, i2cdevlib by Jeff Rowberg and some ESP8266 standard libraries are used.
 
 # Web application
 The web applications main goals are displaying dice roll results and enabling interaction with the dice, like setting the roll mode. Users can open game sessions, add SmartDice devices and participants. When a registered dice is rolled, the result is displayed in the session screen. Dice modes and the battery status are also displayed and the mode can be set via the interface. The client automatically refreshes the page, when needed.
