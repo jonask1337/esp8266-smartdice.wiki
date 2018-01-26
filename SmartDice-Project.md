@@ -32,7 +32,11 @@ The dice firmware is written in [Arduino C](https://www.arduino.cc/reference/en/
 Some libraries, including the [PubSubclient](https://pubsubclient.knolleary.net/) by Nick O'Leary, [WifiManager](https://github.com/tzapu/WiFiManager) by tzapu, [i2cdevlib](https://github.com/jrowberg/i2cdevlib) by Jeff Rowberg and some ESP8266 standard libraries are used.
 
 # Web application
-The web applications main goals are displaying dice roll results and enabling interaction with the dice, like setting the roll mode. Users can open game sessions, add SmartDice devices and participants. When a registered dice is rolled, the result is displayed in the session screen. Dice modes and the battery status are also displayed and the mode can be set via the interface. The client automatically refreshes the page, when needed.
+The web applications main goals are **displaying dice roll results** and **enabling interaction with the dice**, like setting the roll mode.
+
+Users can open game sessions, add SmartDice devices and participants and when a registered dice is rolled, the result is displayed in the session screen. Dice modes and the battery status are also displayed and the mode can be set via the interface. 
+
+The client automatically refreshes the page, when needed.
 
 ## Models
 The django built-in ORM is used for persisting objects. Four models are defined:
