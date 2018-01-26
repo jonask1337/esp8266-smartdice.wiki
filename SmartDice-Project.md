@@ -1,9 +1,11 @@
 # Content
 1. [Introduction](#introduction)
+    - [Project goal](#project-goal)
+    - [Project requirements](#project-requirements)
 1. [Architecture](#architecture)
 1. [Hardware](#hardware)
 1. [Firmware](#firmware)
-1. [Web application](#webapplication)
+1. [Web application](#web-application)
     - [Models](#models)
     - [Views](#views)
     - [Communication](#communication)
