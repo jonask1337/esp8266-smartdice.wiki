@@ -27,6 +27,10 @@ The webapp is hosted on [Heroku](https://www.heroku.com/) and is also connected 
 This figure visualizes the rough architecture, that will be explained in more detail in following sections.
 ![architecture](https://user-images.githubusercontent.com/4355340/35438287-3813466e-0296-11e8-8e17-e20dcda119f8.png)
 # Hardware
+The foundation for the device is a Wemos D1 Mini with the ESP 8266. A battery shield for managing battery charging and discharging, as well as a motion sensor are added. A cardboard case is used to protect the hardware while in use.
+Three LEDs and small resistors and a tactile button are soldered onto a strip board for device IO.
+![hardware](https://user-images.githubusercontent.com/4355340/35439932-5f670730-029d-11e8-83fc-3103393de37c.png)
+
 # Firmware
 The dice firmware is written in [Arduino C](https://www.arduino.cc/reference/en/) and handles recognizing movement, communication with the web app and wifi configuration. It also manages the LEDs and the hardware button on the SmartDice.
 Some libraries, including the [PubSubclient](https://pubsubclient.knolleary.net/) by Nick O'Leary, [WifiManager](https://github.com/tzapu/WiFiManager) by tzapu, [i2cdevlib](https://github.com/jrowberg/i2cdevlib) by Jeff Rowberg and some ESP8266 standard libraries are used.
