@@ -43,8 +43,8 @@ Three LEDs and small resistors and a tactile button are soldered onto a strip bo
 ![hardware plan](https://user-images.githubusercontent.com/4355340/35440998-1a349da8-02a2-11e8-85fc-5e9929509fcc.png)
 ## Microcontroller
 ## Sensor
-As sensor the GY-521 breakout board with a ![MPU-6050](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/) device was used.
-T
+As sensor the GY-521 breakout board with a [MPU-6050](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/) device was used.
+
 
 ## Power supply
 The [Battery Shield](https://wiki.wemos.cc/products:d1_mini_shields:battery_shield) for the WEMOS D1 MINI allows it to power the WEMOS D1 Mini with a lithium battery.
