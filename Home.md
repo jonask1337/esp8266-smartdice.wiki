@@ -15,7 +15,7 @@ Content
 ## Project goal
 ## Project requirements
 
-#Architecture
+# Architecture
 # Hardware
 # Firmware
 # Web application
