@@ -20,7 +20,7 @@ The overall architecture of this project consists mainly of two parts: the Smart
 The SmartDice and web application communicate via an mqtt message broker.
 
 Since the SmartDice needs to be connected to the internet via wifi, a hotspot can be opened on the device to connect a computer or smartphone to it for wifi configuration.
-The webapp is hosted on Heroku and is also connected to the message broker and has access to a database that contains all the information about current sessions.
+The webapp is hosted on [Heroku](https://www.heroku.com/) and is also connected to the message broker and has access to a database that contains all the information about current sessions.
 
 This figure visualizes the rough architecture, that will be explained in more detail in following sections.
 ![architecture](https://user-images.githubusercontent.com/4355340/35438287-3813466e-0296-11e8-8e17-e20dcda119f8.png)
