@@ -49,9 +49,9 @@ As sensor the GY-521 breakout board with a [MPU-6050](https://www.invensense.com
 ## Power supply
 The [Battery Shield](https://wiki.wemos.cc/products:d1_mini_shields:battery_shield) for the WEMOS D1 MINI allows it to power the WEMOS D1 Mini with a lithium battery.
 The lithium battery can be connected via a JST PH2-2.0MM connector with a voltage of 3.3V - 4.2V.
-The battery is charged via a micro usb cable with a maximum voltage of 10V. To indicate the battery level while charging the battery shield has a green and a red led. A resistor was soldered from the the battery shield to the AO pin. With this the voltage of the battery can be read and the battery level determined.
+The battery is charged via a micro usb cable with a maximum voltage of 10V. To indicate the battery level while charging, the battery shield has a green and a red led. A 100k ohm resistor was soldered from the the battery shield to the AO pin. With this the voltage of the battery can be read and the battery level determined.
 
-The lithium battery used for this project has 3.7V and 350mh.
+The lithium battery used for this project has 3.7V and 350mAh.
 
 ## Case
 For the first protoype of the case a custom carcboard box was created.
