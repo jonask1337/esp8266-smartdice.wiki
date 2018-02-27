@@ -62,7 +62,7 @@ It might not as aesthetically pleasing as a 3D printed case but for prototyping 
 # Firmware
 The dice firmware is written in [Arduino C](https://www.arduino.cc/reference/en/) and handles recognizing movement, communication with the web app and wifi configuration. It also manages the LEDs and the hardware button on the SmartDice.
 Some libraries, including the [PubSubclient](https://pubsubclient.knolleary.net/) by Nick O'Leary, [WifiManager](https://github.com/tzapu/WiFiManager) by tzapu, [i2cdevlib](https://github.com/jrowberg/i2cdevlib) by Jeff Rowberg and some ESP8266 standard libraries are used.
-
+![flowchart](https://user-images.githubusercontent.com/6740386/36757464-ee3a7662-1c11-11e8-8f80-14f580beca20.png)
 [TODO]
 
 # Web application
