@@ -38,14 +38,14 @@ The webapp is hosted on [Heroku](https://www.heroku.com/) and is also connected 
 This figure visualizes the rough architecture, that will be explained in more detail in following sections.
 ![architecture](https://user-images.githubusercontent.com/4355340/35438287-3813466e-0296-11e8-8e17-e20dcda119f8.png)
 # Hardware
-The foundation for the device is a Wemos D1 Mini with the ESP 8266. A battery shield for managing battery charging and discharging, as well as a motion sensor are added. A cardboard case is used to protect the hardware while in use.
+The foundation for the device is a [Wemos D1 Mini](https://wiki.wemos.cc/products:d1:d1_mini) with the ESP8266 microcontroller. A battery shield for managing battery charging and discharging, as well as a motion sensor are added. A cardboard case is used to protect the hardware while in use.
 Three LEDs and small resistors and a tactile button are soldered onto a strip board for device IO.
 With the button the user can either start the configuration mode by pressing it for a longer period of time or switch 
 to another mode with a short button press. With the three LEDs it is possible to have up to 8 different modes which would be enough for the smartdice to represent the most popular dice types and one or two game modes.
 ![hardware](https://user-images.githubusercontent.com/4355340/35439932-5f670730-029d-11e8-83fc-3103393de37c.png)
 ![hardware plan](https://user-images.githubusercontent.com/4355340/35440998-1a349da8-02a2-11e8-85fc-5e9929509fcc.png)
 ## Microcontroller
-The most important requirement was to be able to communicate to the web application via a wireless communication technology. The ESP8266 already has a WiFi module which allows it to connect via WiFi to a network. The ESP866 has even enough resources to run a small webserver so that by opening a hotspot the user can connect to the microcontroller and can for example use the webserver to configure the device.<br />
+The most important requirement was to be able to communicate to the web application via a wireless communication technology. The ESP8266 already has a WiFi module which allows it to connect via WiFi to a network. The ESP866 has enough resources to run a small webserver so that by opening a hotspot the user can connect to the microcontroller and can for example use the webserver to configure the device.<br />
 With 11 digital I/O pins and 1 analog pin the ESP8266 also provides enough pins to connect the required LEDs and the button.
 
 ## Sensor
