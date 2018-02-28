@@ -41,9 +41,8 @@ This figure visualizes the rough architecture, that will be explained in more de
 The foundation for the device is a [Wemos D1 Mini](https://wiki.wemos.cc/products:d1:d1_mini) with the ESP8266 microcontroller. A battery shield for managing battery charging and discharging, as well as a motion sensor are added. A cardboard case is used to protect the hardware while in use.
 Three LEDs and small resistors and a tactile button are soldered onto a strip board for device IO.
 With the button the user can either start the configuration mode by pressing it for a longer period of time or switch 
-to another mode with a short button press. With the three LEDs it is possible to have up to 8 different modes which would be enough for the smartdice to represent the most popular dice types and one or two game modes.
+to another mode with a short button press. With the three LEDs it is possible to have up to 8 different modes which would be enough for the smartdice to represent the most popular dice types and one or two game modes.<br />
 ![hardware](https://user-images.githubusercontent.com/4355340/35439932-5f670730-029d-11e8-83fc-3103393de37c.png)
-![hardware plan](https://user-images.githubusercontent.com/4355340/35440998-1a349da8-02a2-11e8-85fc-5e9929509fcc.png)
 ## Microcontroller
 The most important requirement was to be able to communicate to the web application via a wireless communication technology. The ESP8266 already has a WiFi module which allows it to connect via WiFi to a network. The ESP866 has enough resources to run a small webserver so that by opening a hotspot the user can connect to the microcontroller and can for example use the webserver to configure the device.<br />
 With 11 digital I/O pins and 1 analog pin the ESP8266 also provides enough pins to connect the required LEDs and the button.
@@ -66,8 +65,8 @@ If fully charged the battery lasts for around 2-3 hours. For our purposes this i
 For the first protoype of the case a custom carcboard box was created.
 The advantage of using a carboard box is that it can be easily and fast adjusted to your needs.
 It is also pretty lightweight and cheap but still sturdy enough and able to dampen the impact. To offer additional protection from collisions pieces of rubber foam are placed in the interior of the case.
-It might not as aesthetically pleasing as a 3D printed case but for prototyping it is well suited.
-
+It might not as aesthetically pleasing as a 3D printed case but for prototyping it is well suited.<br />
+![hardware plan](https://user-images.githubusercontent.com/4355340/35440998-1a349da8-02a2-11e8-85fc-5e9929509fcc.png)
 # Firmware
 The dice firmware is written in [Arduino C](https://www.arduino.cc/reference/en/) and handles recognizing movement, communication with the web app and wifi configuration. It also manages the LEDs and the hardware button on the SmartDice.
 Due to its large community many Arduino libraries, both for the ESP8266 and the MPU6050 sensor platform, are available.
