@@ -87,7 +87,7 @@ On the other hand, if the button is currently not pressed but was pressed in the
 Every time the button wasn’t pressed in the current nor in the previous cycle it will be checked if the dice was thrown. This is done by calling the `detect_throw` function. [TODO]
 
 # Web application
-The web applications main goals are **displaying dice roll results** and **enabling interaction with the dice**, like setting the roll mode.
+The web applications main goals are **displaying dice roll results** and **enabling interaction with the dice**, like setting the roll mode. It is written in Python using the [Django](https://www.djangoproject.com/) framework and its source code can be found [here](https://github.com/visualJ/smartdice).
 
 Users can open game sessions, add SmartDice devices and participants and when a registered dice is rolled, the result is displayed in the session screen. Dice modes and the battery status are also displayed and the mode can be set via the interface. 
 
