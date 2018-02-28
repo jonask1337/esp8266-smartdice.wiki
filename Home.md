@@ -80,7 +80,7 @@ Below the circuit diagram for the smartdice can be seen as well as a picture of 
 The dice firmware is written in [Arduino C](https://www.arduino.cc/reference/en/) and handles recognizing movement, communication with the web app and wifi configuration. It also manages the LEDs and the hardware button on the SmartDice.
 Due to its large community many Arduino libraries, both for the ESP8266 and the MPU6050 sensor platform, are available.
 
-In this project the [PubSubclient](https://pubsubclient.knolleary.net/) by Nick O'Leary, the [WifiManager](https://github.com/tzapu/WiFiManager) by tzapu, the MPU6050 and I2Cdev libraries from the [i2cdevlib collection](https://github.com/jrowberg/i2cdevlib) by Jeff Rowberg and some ESP8266 standard libraries from the [ESP8266 core arduino project](https://github.com/esp8266/Arduino) are used.
+In this project the [PubSubclient](https://pubsubclient.knolleary.net/) by Nick O'Leary, the [WifiManager](https://github.com/tzapu/WiFiManager) by tzapu, the MPU6050 and I2Cdev libraries from the [i2cdevlib collection](https://github.com/jrowberg/i2cdevlib) by Jeff Rowberg and some ESP8266 standard libraries from the [ESP8266 core arduino project](https://github.com/esp8266/Arduino) are used. The source code can be found [here](https://github.com/jonask1337/esp8266-smartdice).
 
 The main components of an Arduino program are the `setup()` and the `loop()` function. The `setup()` function will run once at the start and is used mainly for initialization purposes. After that the statements included in the `loop()` function will be called continuously.
 
