@@ -25,12 +25,8 @@ But with this the actual physical experience of the dice throw gets lost and wit
 So, the goal of this project was to concept and create a physical dice that can recognize a throw and display the result in a web application. The web interface must be accessible by all players so that everyone can see the result of the dice throw.  The smartdice should also have multiple modes which represent the different dice variants and can be changed in the web application or directly at the smartdice. 
 
 ## Project requirements
-The dice must support a communitcation technology in order to send the result of a throw
-to a phone or computer where it will be displayed in the application.
-To detect a throw a acclereometer or gyroscope must be included in the dice.
-A mobile power supply is required to be able to throw the dice properly.
-All these components should be small enough so that they can fit in a case and still 
-can be thrown around without the danger of killing one of your fellow players.
+One of the main aspects of a IoT Device is the connectivity. The smartdice must communicate with the web application and therefore must feature a wireless communication technology. Also required is at least one sensor so that by analyzing its acquired data a throw can be detected. For the analyzation of the data a microcontroller is needed that can read the sensor values process them and send them to the web application. The microcontroller should also offer other I/O interfaces so that it is possible to change and display the dice modes directly at the smartdice.
+To be able to throw the smartdice properly it not only has to be powered by a portable power source. Also, all these components must fit into a case that is sturdy enough to survive the impact of the throws and light enough that it can be thrown easily.
 
 # Architecture
 The overall architecture of this project consists mainly of two parts: the SmartDice device and a web application.
