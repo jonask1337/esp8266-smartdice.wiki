@@ -58,8 +58,8 @@ The additional gyroscope, which can determine the orientation of an object as we
 Beside the advantage of having both a gyroscope and an accelerometer, also the small size and low price were the deceiving factors to choose the GY-521 board in this project.
 
 ## Power supply
-The [Battery Shield](https://wiki.wemos.cc/products:d1_mini_shields:battery_shield) for the WEMOS D1 MINI allows it to power the WEMOS D1 Mini with a lithium battery.
-The lithium battery can be connected via a JST PH2-2.0MM connector with a voltage of 3.3V - 4.2V.
+The [Battery Shield](https://wiki.wemos.cc/products:d1_mini_shields:battery_shield) for the WEMOS D1 Mini allows it to power the WEMOS D1 Mini with a lithium-ion polymer battery.
+The lithium-ion polymer battery can be connected via a JST PH2-2.0MM connector with a voltage in a range between 3.3V - 4.2V.
 The battery is charged via a micro usb cable with a maximum voltage of 10V. To indicate the battery level while charging, the battery shield has a green and a red led. A 100k ohm resistor was soldered from the the battery shield to the AO pin because the maximum input of the analog pin is only 3.2V. With this the voltage of the battery can be read and a estimation of the battery level determined.
 
 The lithium-ion polymer battery used for this project has a maximum voltage of 4.2V and a capacity of 350mAh.
