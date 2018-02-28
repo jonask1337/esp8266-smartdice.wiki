@@ -43,6 +43,9 @@ Three LEDs and small resistors and a tactile button are soldered onto a strip bo
 ![hardware](https://user-images.githubusercontent.com/4355340/35439932-5f670730-029d-11e8-83fc-3103393de37c.png)
 ![hardware plan](https://user-images.githubusercontent.com/4355340/35440998-1a349da8-02a2-11e8-85fc-5e9929509fcc.png)
 ## Microcontroller
+The most important requirement was to be able to communicate to the web application via a wireless communication technology. The ESP8266 already has a WiFi module which allows it to connect via WiFi to a network. The ESP866 has even enough resources to run a small webserver so that by opening a hotspot the user can connect to the microcontroller and can for example use the webserver to configure the device.<br />
+With 11 digital I/O pins and 1 analog pin the ESP8266 also provides enough pins to connect the required LEDs and the button.
+
 ## Sensor
 As sensor the GY-521 breakout board with a [MPU-6050](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/) device was used.
 The board has a 3-axis accelerometer as well as a 3-axis gyroscope and can communicate with the ESP8266 using the I2C-Bus. The accelerometer measures the static and dynamic acceleration forces on each of its axis. For that reason, it should be able to not only detect motions of the smartdice but also the impact when hitting the ground during a throw.<br />
