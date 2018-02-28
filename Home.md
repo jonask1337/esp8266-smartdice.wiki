@@ -23,7 +23,7 @@ At first the idea behind the project and the requirements arising from the defin
 The next point elaborates the firmware of the SmartDice device and in the last chapter it will be explained how the web application is working.
 
 ## Project goal
-Many tabletop games and especially pen-and-paper role playing games require multiple dices with varying number of sides. Nowadays most of these games can also be played via the internet with multiple players. In this case often you will end upp to just use an application that generates the roll result for you. 
+Many tabletop games and especially pen-and-paper role playing games require multiple dices with varying number of sides. Nowadays most of these games can also be played via the internet with multiple players. In this case often you will end up to just use an application that generates the roll result for you. 
 But with this the actual physical experience of the dice throw gets lost and with it one of the main components that makes these kinds of games so enjoyable.
 
 So, the goal of this project was to concept and create a physical dice that can recognize a throw and display the result in a web application. The web interface must be accessible by all players so that everyone can see the result of the dice throw.  The smartdice should also have multiple modes which represent the different dice variants and can be changed in the web application or directly at the smartdice. 
