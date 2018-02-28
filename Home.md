@@ -69,7 +69,7 @@ If fully charged the battery lasts for around 2-3 hours.
 For the first protoype of the case a custom cardboard box was created.
 The advantage of using a carboard box is that it can be easily and fast adjusted to your needs.
 It is also pretty lightweight and cheap but still sturdy enough and able to dampen the impact. To offer additional protection from collisions pieces of rubber foam are placed in the interior of the case.
-It might not as aesthetically pleasing as a 3D printed case but for prototyping it is well suited.<br />
+It might not be as aesthetically pleasing as a 3D printed case but for prototyping it is well suited.<br />
 
 
 Below the circuit diagram for the smartdice can be seen as well as a picture of the final components without the case.
