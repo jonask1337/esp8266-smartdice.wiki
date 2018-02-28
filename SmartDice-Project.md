@@ -18,6 +18,8 @@
 1. [Conclusion](#conclusion)
 
 # Introduction
+bla
+
 ## Project goal
 Many tabletop games and especially pen-and-paper role playing games require multiple dices with varying number of sides. Nowadays most of these games can also be played via the internet with multiple players. In this case often you will end upp to just use an application that generates the roll result for you. 
 But with this the actual physical experience of the dice throw gets lost and with it one of the main components that makes these kinds of games so enjoyable.
