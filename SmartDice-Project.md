@@ -77,7 +77,7 @@ After that the pin modes for the LEDs, the button and the analog pin will be set
 Then the `update_led()` function will be executed which will either turn on or turn off each LED corresponding to the currently selected mode. At last the `connect_update_subscribe()` function will be called. In this function the MQTT client from the PubSubClient library tries to connect to the MQTT Broker and if it succeeds subscribes to the smartdice/<dice_id>/getmode topic.
 
 The Process of a cycle of the loop() function is roughly shown in the activity diagram below and will be further explained in the following text section.<br />
-![flowchart](https://user-images.githubusercontent.com/6740386/36757464-ee3a7662-1c11-11e8-8f80-14f580beca20.png)
+![flowchart](https://user-images.githubusercontent.com/6740386/36776191-2cb1ec9c-1c65-11e8-9c12-4bda3896d95d.png)
 
 
 # Web application
