@@ -91,7 +91,7 @@ Then the `update_led()` function will be executed which will either turn on or t
 The Process of a cycle of the loop() function is roughly shown in the activity diagram below and will be further explained in the following text section.<br />
 ![flowchart](https://user-images.githubusercontent.com/6740386/36776191-2cb1ec9c-1c65-11e8-9c12-4bda3896d95d.png)
 
-The main tasks in the `loop()` function are to recognize a short and long button press and to detect if the dice thrown. If the button on the dice is pressed for a longer period the configuration mode should be started and if it is just pressed for a short time the dice mode should be changed.<br />
+The main tasks in the `loop()` function are to recognize a short and long button press and to detect if the dice was thrown. If the button on the dice is pressed for a longer period the configuration mode should be started and if it is just pressed for a short time the dice mode should be changed.<br />
 But at first the `loop()` function from the PubSubClient library will be executed if the MQTT client is connected to the MQTT broker. Otherwise incoming messages from subscribed topics would not be processed.
 Now it will be checked if the button is pressed. For that the button state will be read in from the corresponding pin. To differ between the long and the short button press the `press_cycle_count` variable will be incremented if the button is pressed in the current cycle and set to 0 if it is not pressed.  If during a cycle of the main loop the button is pressed and the `press_cycle_count` exceeds a certain threshold, meaning that in the preceding cycles the button was also pressed, the configuration mode will be started.<br />
 
