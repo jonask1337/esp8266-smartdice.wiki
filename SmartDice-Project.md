@@ -66,7 +66,12 @@ For the first protoype of the case a custom carcboard box was created.
 The advantage of using a carboard box is that it can be easily and fast adjusted to your needs.
 It is also pretty lightweight and cheap but still sturdy enough and able to dampen the impact. To offer additional protection from collisions pieces of rubber foam are placed in the interior of the case.
 It might not as aesthetically pleasing as a 3D printed case but for prototyping it is well suited.<br />
+
+
+Below the circuit diagram for the smartdice can be seen as well as a picture of the final components without the case.
 ![hardware plan](https://user-images.githubusercontent.com/4355340/35440998-1a349da8-02a2-11e8-85fc-5e9929509fcc.png)
+![final components](https://user-images.githubusercontent.com/6740386/36805371-888b8318-1cbd-11e8-9bae-be43948b4cd8.jpg)
+
 # Firmware
 The dice firmware is written in [Arduino C](https://www.arduino.cc/reference/en/) and handles recognizing movement, communication with the web app and wifi configuration. It also manages the LEDs and the hardware button on the SmartDice.
 Due to its large community many Arduino libraries, both for the ESP8266 and the MPU6050 sensor platform, are available.
