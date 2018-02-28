@@ -45,7 +45,9 @@ Three LEDs and small resistors and a tactile button are soldered onto a strip bo
 ## Microcontroller
 ## Sensor
 As sensor the GY-521 breakout board with a [MPU-6050](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/) device was used.
-
+The board has a 3-axis accelerometer as well as a 3-axis gyroscope and can communicate with the ESP8266 using the I2C-Bus. The accelerometer measures the static and dynamic acceleration forces on each of its axis. For that reason, it should be able to not only detect motions of the smartdice but also the impact when hitting the ground during a throw.<br />
+The additional gyroscope, which can determine the orientation of an object as well as the roll and pitch, offers the possibility to improve the detection mechanism by using its features combined with the accelerometer. 
+Besides the two sensors also the small size and low price were the deceiving factors to choose it in this project.
 
 ## Power supply
 The [Battery Shield](https://wiki.wemos.cc/products:d1_mini_shields:battery_shield) for the WEMOS D1 MINI allows it to power the WEMOS D1 Mini with a lithium battery.
