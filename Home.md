@@ -18,7 +18,7 @@
 1. [Conclusion](#conclusion)
 
 # Introduction
-This is the documentation of the SmartDice Project by Benedikt Ringlein and Jonas Knorr for the WS17/18 IoT course at the Hochschule RheinMain. <br />
+This is the documentation of the SmartDice project by Benedikt Ringlein and Jonas Knorr for the WS17/18 IoT course at the Hochschule RheinMain. <br />
 At first the idea behind the project and the requirements arising from the defined goals will be specified. When the architecture of the IoT application is shown followed by a description of the components used for building the IoT device.
 The next point elaborates the firmware of the SmartDice device and in the last chapter it will be explained how the web application is working.
 
