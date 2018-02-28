@@ -18,7 +18,9 @@
 1. [Conclusion](#conclusion)
 
 # Introduction
-bla
+This is the documentation of the SmartDice Project by Benedikt Ringlein and Jonas Knorr for the WS17/18 IoT course at the Hochschule RheinMain. <br />
+At first the idea behind the project and the requirements arising from the defined goals will be specified. When the architecture of the IoT application is shown followed by a description of the components used for building the IoT device.
+The next point elaborates the firmware of the SmartDice device and in the last chapter it will be explained how the web application is working.
 
 ## Project goal
 Many tabletop games and especially pen-and-paper role playing games require multiple dices with varying number of sides. Nowadays most of these games can also be played via the internet with multiple players. In this case often you will end upp to just use an application that generates the roll result for you. 
