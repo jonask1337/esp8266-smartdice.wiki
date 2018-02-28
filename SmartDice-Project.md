@@ -66,9 +66,11 @@ It might not as aesthetically pleasing as a 3D printed case but for prototyping 
 
 # Firmware
 The dice firmware is written in [Arduino C](https://www.arduino.cc/reference/en/) and handles recognizing movement, communication with the web app and wifi configuration. It also manages the LEDs and the hardware button on the SmartDice.
-Some libraries, including the [PubSubclient](https://pubsubclient.knolleary.net/) by Nick O'Leary, [WifiManager](https://github.com/tzapu/WiFiManager) by tzapu, [i2cdevlib](https://github.com/jrowberg/i2cdevlib) by Jeff Rowberg and some ESP8266 standard libraries are used.
+Due to its large community many Arduino libraries, both for the ESP8266 and the MPU6050 sensor platform, are available.
 
-The activity diagram below shows the rough process of a cycle of the loop() function.
+In this the [PubSubclient](https://pubsubclient.knolleary.net/) by Nick O'Leary, the [WifiManager](https://github.com/tzapu/WiFiManager) by tzapu, the MPU6050 and I2Cdev libraries from the [i2cdevlib collection](https://github.com/jrowberg/i2cdevlib) by Jeff Rowberg and some ESP8266 standard libraries from the [ESP8266 core arduino project](https://github.com/esp8266/Arduino) are used.
+
+The Process of a cycle of the loop() function is roughly shown in the activity diagram below and will be further explained in the following section.
 ![flowchart](https://user-images.githubusercontent.com/6740386/36757464-ee3a7662-1c11-11e8-8f80-14f580beca20.png)
 [TODO]
 
