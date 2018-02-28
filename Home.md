@@ -84,7 +84,7 @@ In this project the [PubSubclient](https://pubsubclient.knolleary.net/) by Nick 
 
 The main components of an Arduino program are the `setup()` and the `loop()` function. The `setup()` function will run once at the start is used mainly for initialization purposes. After that the statements included in the `loop()` function will be called continuously.
 
-In the firmware for the smartdice at first the SDA and SCL pins where the MPU6050 sensor is connected to the ESP8266 must be set to be able to communicate over the I2C-Bus. For this the Wire and Fastwire libraries from the ESP8266 core project are used.<br />
+In the firmware for the smartdice at first the SDA and SCL pins for the MPU6050 sensor must be set to be able to communicate over the I2C-Bus. For this the Wire and Fastwire libraries from the ESP8266 core project are used.<br />
 After that the pin modes for the LEDs, the button and the analog pin will be set using the `pinMode()` function. It is also necessary to initialize the MPU6050. This is done by calling the `initialize()` function from the MPU6050 library which is included in the i2cdevlib collection. Also the motion detection is enabled and the threshold and duration parameters for the motion detection are set using the `setMotionDetectionThreshold()` and `setMotionDetectionDuration()` function which are as well from the MPU6050 library.<br />
 Then the `update_led()` function will be executed which will either turn on or turn off each LED corresponding to the currently selected mode. At last the `connect_update_subscribe()` function will be called. In this function the MQTT client from the PubSubClient library tries to connect to the MQTT Broker and if it succeeds subscribes to the smartdice/<dice_id>/getmode topic.
 
