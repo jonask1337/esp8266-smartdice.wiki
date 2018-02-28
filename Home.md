@@ -29,14 +29,14 @@ But with this the actual physical experience of the dice throw gets lost and wit
 So, the goal of this project was to concept and create a physical dice that can recognize a throw and display the result in a web application. The web application is accessible by all players so that everyone can see the result of the dice throw. The smartdice should also have multiple modes which represent the different dice variants and can be changed in the web application or directly at the smartdice itself. 
 
 ## Project requirements
-One of the main aspects of a IoT device is the connectivity. The smartdice must communicate with the web application and therefore must feature a wireless communication technology. Also required is at least one sensor so that by analyzing its acquired data a throw can be detected. For the analyzation of the data a microcontroller is needed that can read the sensor values process them and send them to the web application. The microcontroller should also offer other I/O interfaces so that it is possible to change and display the dice modes directly at the smartdice.
-To be able to throw the smartdice properly it not only has to be powered by a portable power source. Also, all these components must fit into a case that is sturdy enough to survive the impact of the throws and light enough that it can be thrown easily.
+One of the main aspects of an IoT device is the connectivity. The smartdice must communicate with the web application and therefore must feature a wireless communication technology. Also required is at least one sensor so that by analyzing its acquired data a throw can be detected. For the analysis of the data a microcontroller is needed that can read the sensor values process them and send them to the web application. The microcontroller should also offer other I/O interfaces so that it is possible to change and display the dice modes directly at the smartdice.
+To be able to throw the smartdice properly it not only has to be powered by a portable power source. Also, all these components must fit into a case that is sturdy enough to survive the impact after the throws and light and small enough that it can be thrown easily.
 
 # Architecture
 The overall architecture of this project consists mainly of two parts: the SmartDice device and a web application.
 The SmartDice and web application communicate via an mqtt message broker.
 
-Since the SmartDice needs to be connected to the internet via wifi, a hotspot can be opened on the device to connect a computer or smartphone to it for wifi configuration.
+Since the SmartDice needs to be connected to the internet via WiFi, a hotspot can be opened on the device to connect a computer or smartphone to it for WiFi configuration.
 The webapp is hosted on [Heroku](https://www.heroku.com/) and is also connected to the message broker and has access to a database that contains all the information about current sessions.
 
 This figure visualizes the rough architecture, that will be explained in more detail in following sections.
@@ -45,17 +45,17 @@ This figure visualizes the rough architecture, that will be explained in more de
 The foundation for the device is a [Wemos D1 Mini](https://wiki.wemos.cc/products:d1:d1_mini) with the ESP8266 microcontroller. A battery shield for managing battery charging and discharging, as well as a motion sensor are added. A cardboard case is used to protect the hardware while in use.
 Three LEDs and small resistors and a tactile button are soldered onto a strip board for device IO.
 With the button the user can either start the configuration mode by pressing it for a longer period of time or switch 
-to another mode with a short button press. With the three LEDs it is possible to have up to 8 different modes which would be enough for the smartdice to represent the most popular dice types and one or two game modes.<br />
+to another mode with a short button press. With the three LEDs it is possible to have up to 8 different modes which would be sufficient for the smartdice to represent the most popular dice types and one or two game modes.<br />
 ![hardware](https://user-images.githubusercontent.com/4355340/35439932-5f670730-029d-11e8-83fc-3103393de37c.png)
 ## Microcontroller
-The most important requirement was to be able to communicate to the web application via a wireless communication technology. The ESP8266 already has a WiFi module which allows it to connect via WiFi to a network. The ESP866 has enough resources to run a small webserver so that by opening a hotspot the user can connect to the microcontroller and can for example use the webserver to configure the device.<br />
+The most important requirement is the ability to communicate with web application via a wireless communication technology. The ESP8266 already has a WiFi module which allows it to connect via WiFi to a network. The ESP866 also has enough resources to run a small webserver so that by opening a hotspot the user can connect to the microcontroller and can for example use the webserver to configure the device.<br />
 With 11 digital I/O pins and 1 analog pin the ESP8266 also provides enough pins to connect the required LEDs and the button.
 
 ## Sensor
-As sensor the GY-521 breakout board with a [MPU-6050](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/) device was used.
+As sensor the GY-521 breakout board with a [MPU-6050](https://www.invensense.com/products/motion-tracking/6-axis/mpu-6050/) device is used.
 The board has a 3-axis accelerometer as well as a 3-axis gyroscope and can communicate with the ESP8266 using the I2C-Bus. The accelerometer measures the static and dynamic acceleration forces on each of its axis. For that reason, it should be able to not only detect motions of the smartdice but also the impact when hitting the ground during a throw.<br />
-The additional gyroscope, which can determine the orientation of an object as well as the roll and pitch, offers the possibility to improve the detection mechanism by using its features combined with the accelerometer. 
-Besides the two sensors also the small size and low price were the deceiving factors to choose it in this project.
+The additional gyroscope, which can determine the orientation of an object as well as the roll and pitch, offers the possibility to improve the detection mechanism by using it combined with the accelerometer. 
+Beside the advantage of having both a gyroscope and an accelerometer, also the small size and low price were the deceiving factors to choose the GY-521 board in this project.
 
 ## Power supply
 The [Battery Shield](https://wiki.wemos.cc/products:d1_mini_shields:battery_shield) for the WEMOS D1 MINI allows it to power the WEMOS D1 Mini with a lithium battery.
